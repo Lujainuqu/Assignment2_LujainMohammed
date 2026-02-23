@@ -1,0 +1,9 @@
+[2026-02-23T04:30:20] 9781250301697:5:The Silent Patient:Alex Michaelides - InvalidISBNException: ISBN must be 13 digits.
+[2026-02-23T04:34:51] 9781501110368 - DuplicateISBNException: Duplicate ISBN found.
+[2026-02-23T04:38:09] The Silent Patient:Alex Michaelides:9781250301697:-5 - MalformedBookEntryException: Copies must be positive.
+[2026-02-23T04:39:52] The Silent Patient: :9781250301697:5”
+ - MalformedBookEntryException: Empty title or author.
+[2026-02-23T04:41:20] The Silent Patient:Alex Michaelides:9781250301697:Five - MalformedBookEntryException: Copies must be an integer.
+[2026-02-23T04:46:55] The Silent Patient:Alex Michaelides:ABC123:5 - InvalidISBNException: ISBN must be 13 digits.
+[2026-02-23T05:11:14] catalog.pdf - InvalidFileNameException: File must end with .txt
+[2026-02-23T05:40:59] catalog.txt - InsufficientArgumentsException: Not enough arguments.
